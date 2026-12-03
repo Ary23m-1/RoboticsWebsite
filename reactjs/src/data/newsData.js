@@ -1,5 +1,23 @@
 const newsData = [
     {
+    title: "T-Shirt Robot at School Events",
+    desc: "",
+    article: "Trojan Robotics brought school spirit to several events this fall with our T-shirt shooting robot! Using pneumatics, our robot launches T-shirts into the crowd at football games and other school activities. This year, we showcased the robot at the Homecoming football game, Homecoming Pep Fest, and the Moorhead vs. Wayzata football game. We love using our robot to bring excitement to our school community while demonstrating the creativity and engineering behind our work.",
+    date: "October 2026",
+    srcOfImage: "/assets/images/blogpost/2026footballgames.JPG",
+    author: "",
+    year: "2026",
+},
+{
+    title: "Medtronic Jumpstart Conference",
+    desc: "",
+    article: "Trojan Robotics is excited to present at the Medtronic Jumpstart Conference on Saturday, November 14th! Running from 9:00 AM to 2:30 PM, the conference will give our team the opportunity to share our robotics experiences, connect with other teams, and meet individuals interested in STEM. We look forward to exchanging ideas, sharing what we have learned through FIRST Robotics, and building connections within the engineering community.",
+    date: "November 14, 2026",
+    srcOfImage: "/assets/images/blogpost/jumpstart.png",
+    author: "",
+    year: "2026",
+},
+    {
   title: "North Star Regional",
   desc: "",
   article: "Trojan Robotics competed at the North Star Regional hosted at the University of Minnesota, where our team worked hard throughout qualification matches and ultimately ranked 10th overall. The event was an exciting opportunity to showcase our robot, collaborate with alliance partners, and learn from other talented teams. Beyond competition, we spent time scouting, watching innovative designs, and building connections within the FRC community. The North Star Regional was a memorable experience that strengthened our teamwork.",
