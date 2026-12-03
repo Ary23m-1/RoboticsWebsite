@@ -54,11 +54,19 @@ const newsLetterData = [
         srcOfNewsLetter: "/assets/newsletter/November2025NEWSLETTER.pdf",
         year:"2025"
     },
-     {
-        date: "December 7, 2026",
-        srcOfImage: "/assets/newsletter/December2025Newsletter.jpg",
-        srcOfNewsLetter: "/assets/newsletter/December2025Newsletter.pdf",
-        year:"2025"
-    },
+    {
+    date: "January 2026",
+    srcOfImage: "/assets/newsletter/January2026overview.png",
+    srcOfNewsLetter: "/assets/newsletter/January2026Newsletter.pdf",
+    year: "2026"
+},
+{
+    date: "February 2026",
+    srcOfImage: "/assets/newsletter/feb2026overview.png",
+    srcOfNewsLetter: "/assets/newsletter/February2026newsletter.pdf",
+    year: "2026"
+},
+    
+   
 ]
 export default newsLetterData;

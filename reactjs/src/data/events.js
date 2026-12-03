@@ -34,7 +34,20 @@ const events = [
     location: "Downtown Wayzata",
     year: "2025",
   },
+  {
+    name: "Minnesota 10,000 Lakes Regional",
+    month: "March",
+    date: "24-27",
+    location: "Minnesota",
+    year: "2027",
+  },
+  {
+  name: "Minnesota 10,000 Lakes Regional",
+  month: "March",
+  date: "24-27",
+  location: "Minnesota",
+  year: "2027",
+},
 ];
 
 export default events;
-
