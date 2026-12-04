@@ -66,6 +66,12 @@ const newsLetterData = [
     srcOfNewsLetter: "/assets/newsletter/February2026newsletter.pdf",
     year: "2026"
 },
+{
+    date: "October 2026",
+    srcOfImage: "/assets/newsletter/October2026Newsletter.png",
+    srcOfNewsLetter: "/assets/newsletter/October2026Newsletter.pdf",
+    year: "2026"
+},
     
    
 ]

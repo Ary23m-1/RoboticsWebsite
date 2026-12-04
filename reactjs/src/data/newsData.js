@@ -11,7 +11,7 @@ const newsData = [
 {
     title: "Medtronic Jumpstart Conference",
     desc: "",
-    article: "Trojan Robotics is excited to present at the Medtronic Jumpstart Conference on Saturday, November 14th! Running from 9:00 AM to 2:30 PM, the conference will give our team the opportunity to share our robotics experiences, connect with other teams, and meet individuals interested in STEM. We look forward to exchanging ideas, sharing what we have learned through FIRST Robotics, and building connections within the engineering community.",
+    article: "Trojan Robotics had the opportunity to present at the Medtronic Jumpstart Conference on Saturday, November 14th! From 9:00 AM to 2:30 PM, our team shared our robotics experiences and connected with students and teams interested in STEM. It was a great opportunity to exchange ideas, showcase what we have learned through FIRST Robotics, and build connections with others in the engineering community. We are grateful for the opportunity to participate and share our passion for robotics!",
     date: "November 14, 2026",
     srcOfImage: "/assets/images/blogpost/jumpstart.png",
     author: "",

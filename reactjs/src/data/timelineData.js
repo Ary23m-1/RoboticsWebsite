@@ -1,4 +1,22 @@
 const timelineData = [
+    {
+    year: "2026",
+    title: "Preseason Kickoff",
+    date: "October 19, 2026",
+    description: "We officially kicked off our preseason with a Family and Student Meeting, bringing together students and families to prepare for the upcoming robotics season!"
+  },
+  {
+    year: "2026",
+    title: "T-Shirt Robot at School Events",
+    date: "October 2026",
+    description: "We brought our T-shirt shooting robot to the Homecoming football game, Homecoming Pep Fest, and Moorhead vs. Wayzata football game, spreading school spirit throughout our community!"
+  },
+  {
+    year: "2026",
+    title: "Medtronic Jumpstart Conference",
+    date: "November 14, 2026",
+    description: "We presented at the Medtronic Jumpstart Conference, sharing our robotics experiences and connecting with other students and teams interested in STEM!"
+  },
   {
     year: "2023",
     title: "Preseason Kickoff",
